@@ -1,0 +1,22 @@
+{
+  "task_name": "Real Estate Industry - Job postings",
+  "title": "Real Estate Industry",
+  "subtitle": "Job postings",
+  "script": "AddRealEstateIndustryTagToJobListings.py",
+  "description": "Adds the Real Estate industry tag to matching job postings.",
+  "chips": [
+    "Industry",
+    "Job Listings"
+  ],
+  "required_columns": [
+    "Employer",
+    "Job Title",
+    "Status"
+  ],
+  "optional_columns": [
+    "Automation Notes",
+    "Last Automation Attempt"
+  ],
+  "supports_index": false,
+  "supports_live": true
+}

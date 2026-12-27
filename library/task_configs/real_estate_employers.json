@@ -1,0 +1,21 @@
+{
+  "task_name": "Real Estate Industry - Employers",
+  "title": "Real Estate Industry",
+  "subtitle": "Employers",
+  "script": "AddRealEstateIndustryTagToEmployers.py",
+  "description": "Adds Real Estate to the employer profile Industry field.",
+  "chips": [
+    "Industry",
+    "Employers"
+  ],
+  "required_columns": [
+    "Employer Name",
+    "Status"
+  ],
+  "optional_columns": [
+    "Automation Notes",
+    "Last Automation Attempt"
+  ],
+  "supports_index": false,
+  "supports_live": true
+}

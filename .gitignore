@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+run_logs/
+stop/
+.demo-profile/
+library/excels/backups/
+# Real workbooks stay on your own machine. Only the made-up samples are tracked.
+library/excels/*
+!library/excels/Sample - *.xlsx

@@ -1,0 +1,24 @@
+{
+  "task_name": "Update Job Functions - Closed job postings",
+  "title": "Update Job Functions",
+  "subtitle": "Closed job postings",
+  "script": "UpdateJobListingFunctions.py",
+  "description": "Sets the approved job function on closed job postings from the Excel sheet.",
+  "chips": [
+    "Application Closed",
+    "Approved Excel Values",
+    "Direct Edit"
+  ],
+  "required_columns": [
+    "Company Name",
+    "Job Title",
+    "Final Function",
+    "Status"
+  ],
+  "optional_columns": [
+    "Automation Notes",
+    "Last Automation Attempt"
+  ],
+  "supports_index": false,
+  "supports_live": true
+}

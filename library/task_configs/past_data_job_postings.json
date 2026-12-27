@@ -1,0 +1,23 @@
+{
+  "task_name": "Past Data Tags - Job postings",
+  "title": "Past Data Tags",
+  "subtitle": "Job postings",
+  "script": "AddStudentGroupPastDataTagsToJobListings.py",
+  "description": "Adds missing Past BBA, Past MSc, and Past MBA student group tags to matching job postings.",
+  "chips": [
+    "Student Groups",
+    "Job Listings"
+  ],
+  "required_columns": [
+    "Company Name",
+    "Job Title",
+    "Student Groups",
+    "Status"
+  ],
+  "optional_columns": [
+    "Automation Notes",
+    "Last Automation Attempt"
+  ],
+  "supports_index": false,
+  "supports_live": true
+}
